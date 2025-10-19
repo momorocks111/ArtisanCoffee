@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brew & Co. | Artisan Coffee</title>
+
+    <!-- Font Awesome Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Font Family -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <div class="product-card" id="productCard">
+        <!-- Coffee Animations -->
+        <div class="product-image">
+          <div class="coffee-scene">
+            <div class="coffee-mug" id="coffeeMug">
+              <!-- The body of the mug -->
+              <div class="mug-body">
+                <div class="mug-shine"></div>
+                <div class="coffee-liquid" id="coffeeLiquid">
+                  <div class="liquid-surface"></div>
+                </div>
+              </div>
+
+              <!-- Handle of the mug -->
+              <div class="mug-handle"></div>
+
+              <!-- The foam from the coffee -->
+              <div class="coffee-foam">
+                <div class="bubble"></div>
+                <div class="bubble"></div>
+                <div class="bubble"></div>
+              </div>
+
+              <!-- The steam that is rising -->
+              <div class="steam">
+                <div class="steam-cloud"></div>
+                <div class="steam-cloud"></div>
+                <div class="steam-cloud"></div>
+              </div>
+            </div>
+
+            <!-- The floating beans -->
+            <div class="coffee-beans">
+              <div class="bean"></div>
+              <div class="bean"></div>
+              <div class="bean"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Information -->
+        <div class="product-info">
+          <div class="badge">Premium Blend</div>
+
+          <h1 class="title">Ethiopian Yirgacheffe</h1>
+          <p class="subtitle">Floral & Citrus Notes</p>
+          <div class="rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <span class="rating-text">4.2 (128 reviews)</span>
+          </div>
+
+          <p class="description">
+            Hand-picked from Ethiopian highlands. Features delicate floral
+            aromas with bright citrus acidity and a clean finish.
+          </p>
+
+          <div class="options">
+            <div class="option-group">
+              <label class="option-label"> Roast Level </label>
+              <div class="option-buttons" id="roastButtons">
+                <button class="option-btn active" data-roast="light">
+                  Light
+                </button>
+                <button class="option-btn" data-roast="medium">Medium</button>
+                <button class="option-btn" data-roast="dark">Dark</button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <label class="option-label">Size</label>
+
+              <div class="option-buttons" id="sizeButtons">
+                <button class="option-btn active" data-size="250g">250g</button>
+                <button class="option-btn" data-size="500g">500g</button>
+                <button class="option-btn" data-size="1kg">1kg</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Checkout -->
+          <div class="price-section">
+            <div class="price-info">
+              <div class="price" id="price">$16.99</div>
+
+              <div class="weight" id="weight">250g bag</div>
+            </div>
+
+            <button class="add-to-cart-btn" id="addToCart">
+              <i class="fas fa-shopping-cart"></i>
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GSAP Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+  </body>
+</html>

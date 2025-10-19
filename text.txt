@@ -1,0 +1,40 @@
+Font Awesome
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+Font Family
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+GSAP Animation Script link
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+<i class="fas fa-shopping-cart"></i>
+<i class="fas fa-check"></i>
+
+Premium Blend
+
+
+Ethiopian Yirgacheffe
+Floral & Citrus Notes
+
+
+4.2 (128 reviews)
+
+Hand-picked from Ethiopian highlands. Features delicate floral
+aromas with bright citrus acidity and a clean finish.
+
+Roast Level
+Light
+Medium
+Dark
+
+Size
+250g
+500g
+1kg
+
+$16.99
+250g bag
+
+Add to Cart
